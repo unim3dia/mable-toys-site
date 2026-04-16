@@ -55,7 +55,7 @@ function ensureHeroTitleMarkup() {
     return;
   }
 
-  const colors = ["#178fbd", "#8b1ec6", "#f0b113", "#db3824", "#1da552", "#7b63c8"];
+  const colors = ["#ffe000", "#ff0099", "#00d4ff", "#ff8c00", "#aaff00", "#c060ff"];
   const chars = [...heroTitle.textContent];
 
   heroTitle.textContent = "";
@@ -259,6 +259,8 @@ clearFiltersButton.addEventListener("click", () => {
   updateFilterChips(getAvailableFilters(allListings));
   renderFilteredListings();
 });
+
+// ─────────────────────────────────────────────────────────────────────────────
 
 loadListings();
 attachHeroInteractions();
