@@ -19,10 +19,10 @@
 
 body {
   margin: 0;
-  /* White at top, fades into deep purple below the hero */
+  /* White at top, long smooth fade into deep purple */
   background:
-    linear-gradient(to bottom, #ffffff 0px, #ffffff 380px, #0f0021 640px)
-    top left / 100% 640px no-repeat,
+    linear-gradient(to bottom, #ffffff 0px, #ffffff 500px, rgba(15,0,33,0.55) 780px, #0f0021 1050px)
+    top left / 100% 1050px no-repeat,
     #0f0021;
   color: var(--ink);
   font-family: "Nunito", sans-serif;
