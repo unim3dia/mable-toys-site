@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mable Toys</title>
+    <meta
+      name="description"
+      content="Mable Toys is Everywhere! Shop live wrestling figure listings and fast-moving eBay auctions."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Nunito:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <div class="top-corner-row">
+        <div class="corner-socials" aria-label="Mable Toys storefront links">
+          <a
+            class="social-icon-link instagram"
+            href="https://www.instagram.com/mabletoys/"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="Mable Toys on Instagram"
+            title="Instagram"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2Zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4Zm9.75 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"
+              />
+            </svg>
+          </a>
+          <a
+            class="social-icon-link ebay"
+            href="https://www.ebay.com/usr/mabletoys"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="Mable Toys eBay store"
+            title="eBay"
+          >
+            <svg viewBox="0 0 120 48" aria-hidden="true">
+              <text x="4" y="34" font-size="31" font-style="italic" font-weight="700" font-family="Arial, Helvetica, sans-serif">
+                <tspan fill="#e53238">e</tspan><tspan fill="#0064d2">b</tspan><tspan fill="#f5af02">a</tspan><tspan fill="#86b817">y</tspan>
+              </text>
+            </svg>
+          </a>
+        </div>
+        <div class="corner-contact">
+          <div class="contact-card">
+            <p class="contact-line"><strong>PayPal:</strong> mabletoys1@gmail.com</p>
+            <p class="contact-line"><strong>VENMO:</strong> @mabletoys</p>
+            <p class="contact-line"><strong>Cashapp:</strong> $mabletoys</p>
+          </div>
+        </div>
+      </div>
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="logo-stage" id="logo-stage">
+            <img
+              class="hero-logo"
+              src="/assets/logo-flat.png"
+              alt="Mable Toys logo"
+            />
+            </div>
+          <h1 class="hero-title" id="hero-title">Mable Toys is Everywhere!!!</h1>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Ending soon</p>
+            <h2>Fast Movers</h2>
+          </div>
+          <p id="fast-movers-note" class="section-note">Ending soon.</p>
+        </div>
+        <div id="fast-movers" class="grid fast-grid">
+          <article class="placeholder-card">Loading live auctions...</article>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Fresh inventory</p>
+            <h2>Latest Listings</h2>
+          </div>
+          <p id="updated-at" class="section-note">Pulling live listings now...</p>
+        </div>
+        <div class="filters-panel">
+          <label class="search-field" for="listing-search">
+            <span class="search-label">Search the collection</span>
+            <input
+              id="listing-search"
+              type="search"
+              placeholder="Search wrestler, brand, line, VHS, figure..."
+            />
+          </label>
+          <div class="filters-head">
+            <p class="filters-title">Quick filters</p>
+            <button id="clear-filters" class="clear-filters" type="button">Clear all</button>
+          </div>
+          <div id="filter-chips" class="filter-chips"></div>
+          <p id="results-summary" class="results-summary">Loading listings...</p>
+        </div>
+        <div id="listings" class="grid listing-grid">
+          <article class="placeholder-card">Loading listings...</article>
+        </div>
+      </section>
+    </main>
+
+    <template id="listing-card-template">
+      <article class="listing-card">
+        <a class="card-link" target="_blank" rel="noreferrer">
+          <div class="image-frame">
+            <img class="listing-image" alt="" loading="lazy" />
+          </div>
+          <div class="listing-body">
+            <h3 class="listing-title"></h3>
+            <p class="listing-price"></p>
+            <div class="listing-meta"></div>
+          </div>
+        </a>
+      </article>
+    </template>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

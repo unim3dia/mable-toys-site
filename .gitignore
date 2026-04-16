@@ -1,0 +1,6 @@
+node_modules/
+.DS_Store
+npm-debug.log*
+.env
+node
+mable-toys-site@1.0.0
